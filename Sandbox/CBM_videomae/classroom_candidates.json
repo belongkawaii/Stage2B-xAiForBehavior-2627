@@ -1,0 +1,161 @@
+{
+  "Object": [
+    {
+      "ID": "O01",
+      "Concept": "Water bottle",
+      "Definition": "A drinking bottle with a cap or visible opening."
+    },
+    {
+      "ID": "O02",
+      "Concept": "Laptop",
+      "Definition": "A portable computer with a hinged screen and keyboard."
+    },
+    {
+      "ID": "O03",
+      "Concept": "Smartphone",
+      "Definition": "A handheld rectangular phone with a touchscreen."
+    },
+    {
+      "ID": "O04",
+      "Concept": "Open notebook",
+      "Definition": "A paper notebook open with visible pages."
+    },
+    {
+      "ID": "O05",
+      "Concept": "Pen",
+      "Definition": "A small slender writing instrument."
+    },
+    {
+      "ID": "O06",
+      "Concept": "Classroom desk",
+      "Definition": "A flat work surface where a student can sit."
+    },
+    {
+      "ID": "O07",
+      "Concept": "Classroom chair",
+      "Definition": "A seat with a backrest near a student desk."
+    },
+    {
+      "ID": "O08",
+      "Concept": "Drinking cup",
+      "Definition": "A drinking vessel with an open rim, such as a mug or cup."
+    },
+    {
+      "ID": "O09",
+      "Concept": "Loose paper",
+      "Definition": "A separate sheet of paper that is not bound into a notebook or book."
+    },
+    {
+      "ID": "O10",
+      "Concept": "Open printed book",
+      "Definition": "A bound book opened to pages containing printed text or illustrations."
+    },
+    {
+      "ID": "O11",
+      "Concept": "Computer monitor",
+      "Definition": "A standalone computer display with a visible screen and frame."
+    },
+    {
+      "ID": "O12",
+      "Concept": "External keyboard",
+      "Definition": "A standalone keyboard with rows of physical keys."
+    },
+    {
+      "ID": "O13",
+      "Concept": "Computer mouse",
+      "Definition": "A handheld pointing device placed beside a computer or keyboard."
+    },
+    {
+      "ID": "O14",
+      "Concept": "Pencil",
+      "Definition": "A slender writing instrument with an exposed graphite tip."
+    },
+    {
+      "ID": "O15",
+      "Concept": "Whiteboard",
+      "Definition": "A smooth light-colored board used as a classroom writing surface."
+    },
+    {
+      "ID": "O16",
+      "Concept": "Projection screen",
+      "Definition": "A flat screen on which projected classroom content can be displayed."
+    }
+  ],
+  "Relation": [
+    {
+      "ID": "R01",
+      "Concept": "Bottle near mouth",
+      "Definition": "The opening of a water bottle is close to a student's mouth."
+    },
+    {
+      "ID": "R02",
+      "Concept": "Hand holding smartphone",
+      "Definition": "A student's fingers grip the edges of a smartphone."
+    },
+    {
+      "ID": "R03",
+      "Concept": "Laptop on desk",
+      "Definition": "A laptop rests on the surface of a desk."
+    },
+    {
+      "ID": "R04",
+      "Concept": "Pen tip against paper",
+      "Definition": "The tip of a pen touches the surface of a sheet of paper."
+    },
+    {
+      "ID": "R05",
+      "Concept": "Head resting on desk",
+      "Definition": "A student's head rests against the desk surface."
+    },
+    {
+      "ID": "R06",
+      "Concept": "Student facing another student",
+      "Definition": "One student's face is oriented toward another student."
+    },
+    {
+      "ID": "R07",
+      "Concept": "Open notebook on desk",
+      "Definition": "An open notebook rests on the top of a classroom desk."
+    },
+    {
+      "ID": "R08",
+      "Concept": "Hand holding bottle",
+      "Definition": "A water bottle is visibly held or supported by the target student's hand."
+    },
+    {
+      "ID": "R09",
+      "Concept": "Cup near mouth",
+      "Definition": "The rim of a drinking cup is positioned close to the target student's visible mouth region."
+    },
+    {
+      "ID": "R10",
+      "Concept": "Hand holding cup",
+      "Definition": "A drinking cup is visibly held or supported by the target student's hand."
+    },
+    {
+      "ID": "R11",
+      "Concept": "Hand on keyboard",
+      "Definition": "The target student's hand visibly contacts the key area of an external keyboard."
+    },
+    {
+      "ID": "R12",
+      "Concept": "Hand on mouse",
+      "Definition": "The target student's hand visibly rests on a computer mouse."
+    },
+    {
+      "ID": "R13",
+      "Concept": "Book held by student",
+      "Definition": "An open printed book is visibly supported by the target student's hand or hands."
+    },
+    {
+      "ID": "R14",
+      "Concept": "Paper on desk",
+      "Definition": "A loose sheet of paper rests on the surface of the target student's desk."
+    },
+    {
+      "ID": "R15",
+      "Concept": "Hand holding pen",
+      "Definition": "A pen is visibly held or supported by the target student's hand."
+    }
+  ]
+}

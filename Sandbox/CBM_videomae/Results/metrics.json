@@ -1,0 +1,100 @@
+{
+  "test_clips": 32,
+  "concept_count": 14,
+  "concepts_evaluated": 14,
+  "best_step": 50,
+  "initial_validation_cosine": -0.05006503313779831,
+  "best_validation_cosine": 0.5508662462234497,
+  "test_cosine_cubed": 0.38607046008110046,
+  "test_by_category": {
+    "Object": 0.406970134803227,
+    "Relation": 0.3651708662509918
+  },
+  "test_by_concept": [
+    {
+      "concept_id": "O01",
+      "concept": "Water bottle",
+      "category": "Object",
+      "test_cosine_cubed": 0.498634934425354
+    },
+    {
+      "concept_id": "O02",
+      "concept": "Laptop",
+      "category": "Object",
+      "test_cosine_cubed": 0.6232404112815857
+    },
+    {
+      "concept_id": "O03",
+      "concept": "Smartphone",
+      "category": "Object",
+      "test_cosine_cubed": 0.4186911880970001
+    },
+    {
+      "concept_id": "O04",
+      "concept": "Open notebook",
+      "category": "Object",
+      "test_cosine_cubed": 0.36092036962509155
+    },
+    {
+      "concept_id": "O05",
+      "concept": "Pen",
+      "category": "Object",
+      "test_cosine_cubed": 0.3629763126373291
+    },
+    {
+      "concept_id": "O06",
+      "concept": "Classroom desk",
+      "category": "Object",
+      "test_cosine_cubed": 0.19778791069984436
+    },
+    {
+      "concept_id": "O07",
+      "concept": "Classroom chair",
+      "category": "Object",
+      "test_cosine_cubed": 0.3865398168563843
+    },
+    {
+      "concept_id": "R01",
+      "concept": "Bottle near mouth",
+      "category": "Relation",
+      "test_cosine_cubed": 0.5177767276763916
+    },
+    {
+      "concept_id": "R02",
+      "concept": "Hand holding smartphone",
+      "category": "Relation",
+      "test_cosine_cubed": 0.37311989068984985
+    },
+    {
+      "concept_id": "R03",
+      "concept": "Laptop on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.5238202214241028
+    },
+    {
+      "concept_id": "R04",
+      "concept": "Pen tip against paper",
+      "category": "Relation",
+      "test_cosine_cubed": 0.30818381905555725
+    },
+    {
+      "concept_id": "R05",
+      "concept": "Head resting on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.4281509816646576
+    },
+    {
+      "concept_id": "R06",
+      "concept": "Student facing another student",
+      "category": "Relation",
+      "test_cosine_cubed": 0.14506319165229797
+    },
+    {
+      "concept_id": "R07",
+      "concept": "Open notebook on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.2600812315940857
+    }
+  ],
+  "metric_scope": "Agreement with CLIP soft labels on a clip-level holdout inside fold 1."
+}

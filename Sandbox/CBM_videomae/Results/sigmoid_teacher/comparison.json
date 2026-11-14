@@ -1,0 +1,21 @@
+{
+  "split_counts": {
+    "train": 142,
+    "validation": 32,
+    "test": 32
+  },
+  "target_activation": "sigmoid",
+  "sigmoid_target_range": [
+    0.5382153391838074,
+    0.5844736695289612
+  ],
+  "baseline": {
+    "selected_step": 50,
+    "heldout_cosine_cubed_vs_raw_clip": 0.38607051968574524
+  },
+  "sigmoid_teacher": {
+    "selected_step": 50,
+    "heldout_cosine_cubed_vs_raw_clip": 0.38570064306259155
+  },
+  "metric_scope": "Both checkpoints compared with the same original CLIP targets on the same holdout."
+}

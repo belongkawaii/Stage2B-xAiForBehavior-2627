@@ -1,0 +1,20 @@
+{
+  "Object": [
+    {"ID": "O01", "Concept": "Water bottle", "Definition": "A drinking bottle with a cap or visible opening."},
+    {"ID": "O02", "Concept": "Laptop", "Definition": "A portable computer with a hinged screen and keyboard."},
+    {"ID": "O03", "Concept": "Smartphone", "Definition": "A handheld rectangular phone with a touchscreen."},
+    {"ID": "O04", "Concept": "Open notebook", "Definition": "A paper notebook open with visible pages."},
+    {"ID": "O05", "Concept": "Pen", "Definition": "A small slender writing instrument."},
+    {"ID": "O06", "Concept": "Classroom desk", "Definition": "A flat work surface where a student can sit."},
+    {"ID": "O07", "Concept": "Classroom chair", "Definition": "A seat with a backrest near a student desk."}
+  ],
+  "Relation": [
+    {"ID": "R01", "Concept": "Bottle near mouth", "Definition": "The opening of a water bottle is close to a student's mouth."},
+    {"ID": "R02", "Concept": "Hand holding smartphone", "Definition": "A student's fingers grip the edges of a smartphone."},
+    {"ID": "R03", "Concept": "Laptop on desk", "Definition": "A laptop rests on the surface of a desk."},
+    {"ID": "R04", "Concept": "Pen tip against paper", "Definition": "The tip of a pen touches the surface of a sheet of paper."},
+    {"ID": "R05", "Concept": "Head resting on desk", "Definition": "A student's head rests against the desk surface."},
+    {"ID": "R06", "Concept": "Student facing another student", "Definition": "One student's face is oriented toward another student."},
+    {"ID": "R07", "Concept": "Open notebook on desk", "Definition": "An open notebook rests on the top of a classroom desk."}
+  ]
+}

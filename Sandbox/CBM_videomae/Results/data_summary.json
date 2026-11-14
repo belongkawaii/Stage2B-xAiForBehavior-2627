@@ -1,0 +1,40 @@
+{
+  "embedding_rows": 224,
+  "matched_clips": 206,
+  "missing_video_ids": [
+    "sleeping/sleep (51)",
+    "sleeping/sleep (52)",
+    "sleeping/sleep (55)",
+    "sleeping/sleep (56)",
+    "sleeping/sleep (61)",
+    "sleeping/sleep (64)",
+    "sleeping/sleep (66)",
+    "sleeping/sleep (67)",
+    "sleeping/sleep (68)",
+    "sleeping/sleep (69)",
+    "talking/talk (53)",
+    "talking/talk (54)",
+    "talking/talk (55)",
+    "talking/talk (56)",
+    "talking/talk (57)",
+    "talking/talk (58)",
+    "talking/talk (59)",
+    "talking/talk (60)"
+  ],
+  "matched_by_action": {
+    "drinking": 32,
+    "lecture": 32,
+    "play_phone": 32,
+    "sleeping": 22,
+    "talking": 24,
+    "watch_computer": 32,
+    "writing": 32
+  },
+  "split_sizes": {
+    "train": 142,
+    "validation": 32,
+    "test": 32
+  },
+  "frames_per_clip_limit": 4,
+  "seed": 42
+}

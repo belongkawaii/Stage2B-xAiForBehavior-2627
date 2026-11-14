@@ -1,0 +1,203 @@
+{
+  "test_clips": 70,
+  "concept_count": 31,
+  "concepts_evaluated": 31,
+  "best_step": 50,
+  "initial_validation_cosine": 1.0929761629085988e-05,
+  "best_validation_cosine": 0.4822346568107605,
+  "test_cosine_cubed": 0.3952183425426483,
+  "test_by_category": {
+    "Object": 0.3883361676707864,
+    "Relation": 0.40255940159161885
+  },
+  "test_by_concept": [
+    {
+      "concept_id": "O01",
+      "concept": "Water bottle",
+      "category": "Object",
+      "test_cosine_cubed": 0.49036264419555664
+    },
+    {
+      "concept_id": "O02",
+      "concept": "Laptop",
+      "category": "Object",
+      "test_cosine_cubed": 0.5039600729942322
+    },
+    {
+      "concept_id": "O03",
+      "concept": "Smartphone",
+      "category": "Object",
+      "test_cosine_cubed": 0.3955736458301544
+    },
+    {
+      "concept_id": "O04",
+      "concept": "Open notebook",
+      "category": "Object",
+      "test_cosine_cubed": 0.38959991931915283
+    },
+    {
+      "concept_id": "O05",
+      "concept": "Pen",
+      "category": "Object",
+      "test_cosine_cubed": 0.4422799348831177
+    },
+    {
+      "concept_id": "O06",
+      "concept": "Classroom desk",
+      "category": "Object",
+      "test_cosine_cubed": 0.21282359957695007
+    },
+    {
+      "concept_id": "O07",
+      "concept": "Classroom chair",
+      "category": "Object",
+      "test_cosine_cubed": 0.09103107452392578
+    },
+    {
+      "concept_id": "O08",
+      "concept": "Drinking cup",
+      "category": "Object",
+      "test_cosine_cubed": 0.6027465462684631
+    },
+    {
+      "concept_id": "O09",
+      "concept": "Loose paper",
+      "category": "Object",
+      "test_cosine_cubed": 0.4537549912929535
+    },
+    {
+      "concept_id": "O10",
+      "concept": "Open printed book",
+      "category": "Object",
+      "test_cosine_cubed": 0.4096432626247406
+    },
+    {
+      "concept_id": "O11",
+      "concept": "Computer monitor",
+      "category": "Object",
+      "test_cosine_cubed": 0.3438394069671631
+    },
+    {
+      "concept_id": "O12",
+      "concept": "External keyboard",
+      "category": "Object",
+      "test_cosine_cubed": 0.3040773868560791
+    },
+    {
+      "concept_id": "O13",
+      "concept": "Computer mouse",
+      "category": "Object",
+      "test_cosine_cubed": 0.3549109697341919
+    },
+    {
+      "concept_id": "O14",
+      "concept": "Pencil",
+      "category": "Object",
+      "test_cosine_cubed": 0.5442996025085449
+    },
+    {
+      "concept_id": "O15",
+      "concept": "Whiteboard",
+      "category": "Object",
+      "test_cosine_cubed": 0.4527128338813782
+    },
+    {
+      "concept_id": "O16",
+      "concept": "Projection screen",
+      "category": "Object",
+      "test_cosine_cubed": 0.2217627912759781
+    },
+    {
+      "concept_id": "R01",
+      "concept": "Bottle near mouth",
+      "category": "Relation",
+      "test_cosine_cubed": 0.33443188667297363
+    },
+    {
+      "concept_id": "R02",
+      "concept": "Hand holding smartphone",
+      "category": "Relation",
+      "test_cosine_cubed": 0.3340652287006378
+    },
+    {
+      "concept_id": "R03",
+      "concept": "Laptop on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.3343935012817383
+    },
+    {
+      "concept_id": "R04",
+      "concept": "Pen tip against paper",
+      "category": "Relation",
+      "test_cosine_cubed": 0.5014607310295105
+    },
+    {
+      "concept_id": "R05",
+      "concept": "Head resting on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.4478091895580292
+    },
+    {
+      "concept_id": "R06",
+      "concept": "Student facing another student",
+      "category": "Relation",
+      "test_cosine_cubed": 0.06058204174041748
+    },
+    {
+      "concept_id": "R07",
+      "concept": "Open notebook on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.36796534061431885
+    },
+    {
+      "concept_id": "R08",
+      "concept": "Hand holding bottle",
+      "category": "Relation",
+      "test_cosine_cubed": 0.49922043085098267
+    },
+    {
+      "concept_id": "R09",
+      "concept": "Cup near mouth",
+      "category": "Relation",
+      "test_cosine_cubed": 0.37283340096473694
+    },
+    {
+      "concept_id": "R10",
+      "concept": "Hand holding cup",
+      "category": "Relation",
+      "test_cosine_cubed": 0.6614722013473511
+    },
+    {
+      "concept_id": "R11",
+      "concept": "Hand on keyboard",
+      "category": "Relation",
+      "test_cosine_cubed": 0.33446577191352844
+    },
+    {
+      "concept_id": "R12",
+      "concept": "Hand on mouse",
+      "category": "Relation",
+      "test_cosine_cubed": 0.372632771730423
+    },
+    {
+      "concept_id": "R13",
+      "concept": "Book held by student",
+      "category": "Relation",
+      "test_cosine_cubed": 0.43282508850097656
+    },
+    {
+      "concept_id": "R14",
+      "concept": "Paper on desk",
+      "category": "Relation",
+      "test_cosine_cubed": 0.4212847352027893
+    },
+    {
+      "concept_id": "R15",
+      "concept": "Hand holding pen",
+      "category": "Relation",
+      "test_cosine_cubed": 0.5629487037658691
+    }
+  ],
+  "target_activation": "sigmoid",
+  "metric_scope": "Agreement with VLM soft labels on the test clips in the supplied split."
+}

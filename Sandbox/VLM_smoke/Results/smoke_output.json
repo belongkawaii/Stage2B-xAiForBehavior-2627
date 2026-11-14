@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-11-07T08:50:38.763052+00:00",
+  "dataset": {
+    "path": "D:\\AI\\Research\\Sandbox\\VLM_smoke\\Dataset",
+    "clip_count_discovered": 1,
+    "clip_count_scored": 1,
+    "action_folder_names_used_as_evidence": false
+  },
+  "model": {
+    "name": "openai/clip-vit-base-patch32",
+    "architecture": "CLIP image-text dual encoder",
+    "device": "cpu"
+  },
+  "matching": {
+    "similarity": "cosine similarity between L2-normalized image and text embeddings",
+    "clip_aggregation": "mean of the highest-scoring frame fraction",
+    "topk_fraction": 0.2,
+    "threshold": 0.25,
+    "min_support_frames": 1,
+    "max_frames_per_clip": 8,
+    "note": "Scores are similarities, not calibrated probabilities. Tune the threshold on labeled validation clips."
+  },
+  "candidate_source": "D:\\AI\\Research\\Sandbox\\VLM_smoke\\Concepts\\smoke_candidates.json",
+  "motion_candidates_skipped": 0,
+  "concepts": {
+    "Object": [
+      {
+        "id": "OBJECT_001",
+        "concept": "Water bottle",
+        "definition": "A reusable bottle used for drinking water, visible on or near a classroom desk.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.265238,
+        "mean_score_when_matched": 0.265238,
+        "best_clip_score": 0.265238,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.265238,
+            "support_frames_over_threshold": 1,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00023.jpg",
+                "cosine_similarity": 0.285761
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.244716
+              },
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.243335
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "OBJECT_002",
+        "concept": "Laptop computer",
+        "definition": "A portable computer with a hinged screen, placed on a classroom desk.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.312099,
+        "mean_score_when_matched": 0.312099,
+        "best_clip_score": 0.312099,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.312099,
+            "support_frames_over_threshold": 8,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.318491
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.305708
+              },
+              {
+                "frame": "drinking (1)_00001.jpg",
+                "cosine_similarity": 0.304355
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Relation": [
+      {
+        "id": "RELATION_001",
+        "concept": "Hand near water bottle",
+        "definition": "A student's hand is close to a water bottle on the desk.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.298667,
+        "mean_score_when_matched": 0.298667,
+        "best_clip_score": 0.298667,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.298667,
+            "support_frames_over_threshold": 8,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00023.jpg",
+                "cosine_similarity": 0.31521
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.282124
+              },
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.273421
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "RELATION_002",
+        "concept": "Student sitting at desk",
+        "definition": "A student is seated at a desk in the classroom.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.304853,
+        "mean_score_when_matched": 0.304853,
+        "best_clip_score": 0.304853,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.304853,
+            "support_frames_over_threshold": 8,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.307334
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.302371
+              },
+              {
+                "frame": "drinking (1)_00001.jpg",
+                "cosine_similarity": 0.297099
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "candidate_audit": {
+    "Object": [
+      {
+        "id": "OBJECT_001",
+        "concept": "Water bottle",
+        "definition": "A reusable bottle used for drinking water, visible on or near a classroom desk.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.265238,
+        "mean_score_when_matched": 0.265238,
+        "best_clip_score": 0.265238,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.265238,
+            "support_frames_over_threshold": 1,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00023.jpg",
+                "cosine_similarity": 0.285761
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.244716
+              },
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.243335
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "OBJECT_002",
+        "concept": "Laptop computer",
+        "definition": "A portable computer with a hinged screen, placed on a classroom desk.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.312099,
+        "mean_score_when_matched": 0.312099,
+        "best_clip_score": 0.312099,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.312099,
+            "support_frames_over_threshold": 8,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.318491
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.305708
+              },
+              {
+                "frame": "drinking (1)_00001.jpg",
+                "cosine_similarity": 0.304355
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Relation": [
+      {
+        "id": "RELATION_001",
+        "concept": "Hand near water bottle",
+        "definition": "A student's hand is close to a water bottle on the desk.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.298667,
+        "mean_score_when_matched": 0.298667,
+        "best_clip_score": 0.298667,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.298667,
+            "support_frames_over_threshold": 8,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00023.jpg",
+                "cosine_similarity": 0.31521
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.282124
+              },
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.273421
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "RELATION_002",
+        "concept": "Student sitting at desk",
+        "definition": "A student is seated at a desk in the classroom.",
+        "present_in_dataset": true,
+        "matched_clip_count": 1,
+        "clip_prevalence": 1.0,
+        "mean_clip_score": 0.304853,
+        "mean_score_when_matched": 0.304853,
+        "best_clip_score": 0.304853,
+        "matched_clips": [
+          {
+            "clip_id": "drinking/drinking (1)",
+            "action_folder": "drinking",
+            "score": 0.304853,
+            "support_frames_over_threshold": 8,
+            "sampled_frame_count": 8,
+            "evidence_frames": [
+              {
+                "frame": "drinking (1)_00020.jpg",
+                "cosine_similarity": 0.307334
+              },
+              {
+                "frame": "drinking (1)_00008.jpg",
+                "cosine_similarity": 0.302371
+              },
+              {
+                "frame": "drinking (1)_00001.jpg",
+                "cosine_similarity": 0.297099
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "clip_results": [
+    {
+      "clip_id": "drinking/drinking (1)",
+      "action_folder": "drinking",
+      "frame_count": 27,
+      "sampled_frame_count": 8,
+      "matches": [
+        {
+          "id": "OBJECT_002",
+          "category": "Object",
+          "concept": "Laptop computer",
+          "score": 0.312099,
+          "support_frames_over_threshold": 8,
+          "evidence_frames": [
+            {
+              "frame": "drinking (1)_00020.jpg",
+              "cosine_similarity": 0.318491
+            },
+            {
+              "frame": "drinking (1)_00008.jpg",
+              "cosine_similarity": 0.305708
+            },
+            {
+              "frame": "drinking (1)_00001.jpg",
+              "cosine_similarity": 0.304355
+            }
+          ]
+        },
+        {
+          "id": "RELATION_002",
+          "category": "Relation",
+          "concept": "Student sitting at desk",
+          "score": 0.304853,
+          "support_frames_over_threshold": 8,
+          "evidence_frames": [
+            {
+              "frame": "drinking (1)_00020.jpg",
+              "cosine_similarity": 0.307334
+            },
+            {
+              "frame": "drinking (1)_00008.jpg",
+              "cosine_similarity": 0.302371
+            },
+            {
+              "frame": "drinking (1)_00001.jpg",
+              "cosine_similarity": 0.297099
+            }
+          ]
+        },
+        {
+          "id": "RELATION_001",
+          "category": "Relation",
+          "concept": "Hand near water bottle",
+          "score": 0.298667,
+          "support_frames_over_threshold": 8,
+          "evidence_frames": [
+            {
+              "frame": "drinking (1)_00023.jpg",
+              "cosine_similarity": 0.31521
+            },
+            {
+              "frame": "drinking (1)_00008.jpg",
+              "cosine_similarity": 0.282124
+            },
+            {
+              "frame": "drinking (1)_00020.jpg",
+              "cosine_similarity": 0.273421
+            }
+          ]
+        },
+        {
+          "id": "OBJECT_001",
+          "category": "Object",
+          "concept": "Water bottle",
+          "score": 0.265238,
+          "support_frames_over_threshold": 1,
+          "evidence_frames": [
+            {
+              "frame": "drinking (1)_00023.jpg",
+              "cosine_similarity": 0.285761
+            },
+            {
+              "frame": "drinking (1)_00008.jpg",
+              "cosine_similarity": 0.244716
+            },
+            {
+              "frame": "drinking (1)_00020.jpg",
+              "cosine_similarity": 0.243335
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

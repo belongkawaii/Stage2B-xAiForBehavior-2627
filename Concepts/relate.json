@@ -1,0 +1,42 @@
+[
+    {
+        "ID": "RELATE_001",
+        "Concept": "Student holding object",
+        "Definition": "A student maintains physical contact with an object using one or both hands."
+    },
+    {
+        "ID": "RELATE_002",
+        "Concept": "Student sitting at desk",
+        "Definition": "A student is positioned on a chair at a desk or table surface, with their body supported and oriented toward the surface."
+    },
+    {
+        "ID": "RELATE_003",
+        "Concept": "Student looking at screen",
+        "Definition": "A student directs their gaze toward the screen of a laptop computer."
+    },
+    {
+        "ID": "RELATE_004",
+        "Concept": "Student using laptop",
+        "Definition": "A student has their hands positioned on or near a laptop, indicating interaction with the device."
+    },
+    {
+        "ID": "RELATE_005",
+        "Concept": "Student interacting with laptop",
+        "Definition": "A student has physical contact with a laptop computer, using it as an object."
+    },
+    {
+        "ID": "RELATE_006",
+        "Concept": "Student using mouse",
+        "Definition": "A student has physical contact with a computer mouse, operating it with their hand."
+    },
+    {
+        "ID": "RELATE_007",
+        "Concept": "Student leaning on another student",
+        "Definition": "One student's body is positioned in close physical contact with and resting against another student."
+    },
+    {
+        "ID": "RELATE_008",
+        "Concept": "Student interacting with another student",
+        "Definition": "Two students are in close proximity and engaging in a shared activity or communication."
+    }
+]

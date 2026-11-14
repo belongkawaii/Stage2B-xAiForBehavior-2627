@@ -1,0 +1,21 @@
+{
+  "dataset": "D:\\AI\\Research\\Dataset\\EduAction_img",
+  "embedding_rows": 350,
+  "matched_clips": 350,
+  "missing_video_ids": [],
+  "matched_by_action": {
+    "drinking": 50,
+    "lecture": 50,
+    "play_phone": 50,
+    "sleeping": 50,
+    "talking": 50,
+    "watch_computer": 50,
+    "writing": 50
+  },
+  "split_sizes": {
+    "train": 224,
+    "validation": 56,
+    "test": 70
+  },
+  "seed": null
+}

@@ -1,0 +1,52 @@
+[
+    {
+        "ID": "MOTION_001",
+        "Concept": "Drinking",
+        "Definition": "A student brings a container to their mouth and consumes liquid."
+    },
+    {
+        "ID": "MOTION_002",
+        "Concept": "Looking away",
+        "Definition": "A student turns their head or gaze away from a primary focus point."
+    },
+    {
+        "ID": "MOTION_003",
+        "Concept": "Looking down",
+        "Definition": "A student directs their gaze towards their desk or lap."
+    },
+    {
+        "ID": "MOTION_004",
+        "Concept": "Looking at laptop",
+        "Definition": "A student directs their gaze towards the screen of a laptop."
+    },
+    {
+        "ID": "MOTION_005",
+        "Concept": "Speaking",
+        "Definition": "A student is producing vocal sounds, indicated by mouth movement."
+    },
+    {
+        "ID": "MOTION_006",
+        "Concept": "Raising hand",
+        "Definition": "A student lifts one or both arms upward."
+    },
+    {
+        "ID": "MOTION_007",
+        "Concept": "Pointing",
+        "Definition": "A student extends an arm and directs a finger towards a specific direction or object."
+    },
+    {
+        "ID": "MOTION_008",
+        "Concept": "Writing",
+        "Definition": "A student moves a writing instrument across a surface to create marks."
+    },
+    {
+        "ID": "MOTION_009",
+        "Concept": "Turning head",
+        "Definition": "A student rotates their head to look in a different direction."
+    },
+    {
+        "ID": "MOTION_010",
+        "Concept": "Looking at desk",
+        "Definition": "A student directs their gaze downward toward the surface of their desk."
+    }
+]

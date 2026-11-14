@@ -1,0 +1,66 @@
+{
+  "Object": [
+    {
+      "ID": "OBJECT_001",
+      "Concept": "Water bottle",
+      "Definition": "A reusable bottle used for drinking water, visible on or near a classroom desk."
+    },
+    {
+      "ID": "OBJECT_002",
+      "Concept": "Laptop computer",
+      "Definition": "A portable computer with a hinged screen, placed on a classroom desk."
+    },
+    {
+      "ID": "OBJECT_003",
+      "Concept": "Classroom desk",
+      "Definition": "A desk with a flat surface used by a student in a classroom."
+    },
+    {
+      "ID": "OBJECT_004",
+      "Concept": "Chair",
+      "Definition": "A seat with a backrest next to a classroom desk."
+    },
+    {
+      "ID": "OBJECT_005",
+      "Concept": "Open notebook",
+      "Definition": "A notebook lying open with two visible paper pages."
+    },
+    {
+      "ID": "OBJECT_006",
+      "Concept": "Microscope",
+      "Definition": "An optical microscope with an eyepiece and a stage for a specimen."
+    }
+  ],
+  "Relation": [
+    {
+      "ID": "RELATION_001",
+      "Concept": "Hand near water bottle",
+      "Definition": "A student's hand is close to a water bottle on the desk."
+    },
+    {
+      "ID": "RELATION_002",
+      "Concept": "Student sitting at desk",
+      "Definition": "A student is seated at a desk in the classroom."
+    },
+    {
+      "ID": "RELATION_003",
+      "Concept": "Hand holding water bottle",
+      "Definition": "A student's fingers are wrapped around a water bottle."
+    },
+    {
+      "ID": "RELATION_004",
+      "Concept": "Water bottle near mouth",
+      "Definition": "The opening of a water bottle is close to a student's mouth."
+    },
+    {
+      "ID": "RELATION_005",
+      "Concept": "Open notebook on desk",
+      "Definition": "An open notebook rests flat on the top of a classroom desk."
+    },
+    {
+      "ID": "RELATION_006",
+      "Concept": "Microscope on desk",
+      "Definition": "The base of a microscope rests on the top of a classroom desk."
+    }
+  ]
+}

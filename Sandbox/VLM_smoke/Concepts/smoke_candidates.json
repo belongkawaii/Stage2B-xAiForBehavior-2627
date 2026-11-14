@@ -1,0 +1,26 @@
+{
+  "Object": [
+    {
+      "ID": "OBJECT_001",
+      "Concept": "Water bottle",
+      "Definition": "A reusable bottle used for drinking water, visible on or near a classroom desk."
+    },
+    {
+      "ID": "OBJECT_002",
+      "Concept": "Laptop computer",
+      "Definition": "A portable computer with a hinged screen, placed on a classroom desk."
+    }
+  ],
+  "Relation": [
+    {
+      "ID": "RELATION_001",
+      "Concept": "Hand near water bottle",
+      "Definition": "A student's hand is close to a water bottle on the desk."
+    },
+    {
+      "ID": "RELATION_002",
+      "Concept": "Student sitting at desk",
+      "Definition": "A student is seated at a desk in the classroom."
+    }
+  ]
+}
