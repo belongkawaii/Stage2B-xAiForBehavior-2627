@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "component": "object_vocabulary",
+      "source_path": "D:\\AI\\Research\\Sandbox\\LLM_Relation\\Results_object_v2\\object_candidates.json",
+      "sha256": "fadaf8ce0007090f60e070c170290c153c9a78c40acc8a7d7c8c276c377b9a6f",
+      "reuse": "Copied Object entries with unchanged IDs, names and definitions; added explicit detector label mappings."
+    },
+    {
+      "component": "detector_and_tracking_reference",
+      "source_path": "D:\\AI\\Research\\Sandbox\\LLM_Relation_Unified\\bodypart\\run_bodypart.py",
+      "sha256": "f8a34db1248779801a2207c1ca52b886c7b9bb51542f49c5545a8f29db20d82b",
+      "reuse": "Adapted EfficientDet inference, box restoration/NMS and motion/IoU tracking; removed pose and interaction scoring."
+    },
+    {
+      "component": "clip_matching_reference",
+      "source_path": "D:\\AI\\Research\\Scripts\\vlm_concept_matcher.py",
+      "sha256": "76254ef4faf48fcaffee708758e0c412f7d260486c8e2b89e2f8dbfe943b42b5",
+      "reuse": "Adapted Object prompts, normalized embedding matching and Transformers output compatibility; now applied to individual box crops."
+    }
+  ],
+  "shared_assets_read_only": [
+    "D:/AI/Research/Sandbox/LLM_Relation_BodyPart/Models/efficientdet_lite2.tflite",
+    "D:/AI/Research/Sandbox/LLM_Relation_BodyPart/.deps",
+    "D:/AI/Research/Models/clip-vit-base-patch32"
+  ],
+  "omitted_components": [
+    "Relation training and pseudo-labeling",
+    "Medoid and Motion Clustering",
+    "VideoMAE clip-level projection",
+    "Pose/body-part detection",
+    "held_by and brings_to_mouth scoring"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "validated_at_utc": "2026-12-08T15:08:13.714836+00:00",
+  "notebook_path": "D:\\AI\\Research\\Sandbox\\VLM_RelationNew\\Colab\\VLM_RelationNew_Colab.ipynb",
+  "notebook_sha256": "2da27ba1918055ffee7c70b7f8bc8bce278eba75494b279b80719c52743149fb",
+  "notebook_size_bytes": 162020,
+  "embedded_file_count": 15,
+  "embedded_files_verified": true,
+  "notebook_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "snapshot_smoke": {
+    "status": "completed",
+    "source_modules_isolated": true,
+    "module_paths": {
+      "pipeline": "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\object_pipeline\\pipeline.py",
+      "matcher": "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\object_pipeline\\matcher.py",
+      "detector": "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\object_pipeline\\grounded_detector.py",
+      "tracking": "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\object_pipeline\\tracking.py"
+    },
+    "workspace": "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew",
+    "output": "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\Results\\snapshot_smoke_final_nms_20261208_150751",
+    "elapsed_seconds": 20.632,
+    "frame_count": 1,
+    "source_frame_indices": [
+      1
+    ],
+    "observed_classes": [
+      "Bottle",
+      "Pen"
+    ],
+    "observed_object_count": 4,
+    "max_age": 12,
+    "raw_nms_iou": 0.4,
+    "verified_nms_iou": 0.35,
+    "command": [
+      "D:\\AI\\Research\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-u",
+      "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\run_objects.py",
+      "--clip",
+      "D:/AI/Research/Dataset/EduAction_img/drinking/drinking (16)",
+      "--max-frames",
+      "1",
+      "--detector",
+      "grounded",
+      "--object-model",
+      "D:\\AI\\Research\\Sandbox\\VLM_RelationNew\\Models\\grounding-dino-tiny",
+      "--clip-model",
+      "D:/AI/Research/Models/clip-vit-base-patch32",
+      "--vision-deps",
+      "D:\\AI\\Research\\Sandbox\\VLM_RelationNew\\.deps_yolo",
+      "--output",
+      "D:\\AI\\tmp\\colab_snapshot_validation\\VLM_RelationNew\\Results\\snapshot_smoke_final_nms_20261208_150751",
+      "--preview",
+      "--device",
+      "cpu",
+      "--detector-device",
+      "cpu",
+      "--threads",
+      "2",
+      "--max-age",
+      "12"
+    ],
+    "network_disabled": true,
+    "hosted_colab_executed": false,
+    "gpu_executed": false,
+    "device": "cpu"
+  },
+  "limitation": "This validates the exact final notebook source payload with existing local models on Windows CPU, not a hosted Google Colab runtime or its dependency installation."
+}

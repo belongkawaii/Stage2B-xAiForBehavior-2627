@@ -1,0 +1,14 @@
+# Primary Grounding DINO + CLIP dependencies for a NEW environment.
+# Preserve an existing compatible Colab GPU torch/torchvision pair.
+# Local Research/.venv uses torch 2.13 CPU with torchvision 0.28.0 from .deps_yolo.
+torch>=2.6,<3
+torchvision>=0.21,<0.30
+transformers>=4.44,<6
+huggingface-hub>=0.25,<3
+Pillow>=10
+numpy>=1.26
+scipy>=1.11
+opencv-python>=4.9,!=4.13.0.90
+# Optional comparison backends only; neither is needed by Grounding DINO:
+# ultralytics==8.4.230   # --detector yolo
+# mediapipe==0.10.32    # --detector efficientdet

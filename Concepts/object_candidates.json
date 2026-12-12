@@ -1,0 +1,107 @@
+{
+  "Object": [
+    {
+      "ID": "O001",
+      "Concept": "Bottle",
+      "Definition": "A cylindrical container with a narrow neck and cap, often made of clear plastic, differing from a cup by its sealed top and vertical orientation.",
+      "detector_labels": [
+        "bottle"
+      ],
+      "enabled_for_tracking": true,
+      "matching_prompts": [
+        "A cropped photo of a plastic water bottle.",
+        "A bottle with a narrow neck and screw cap.",
+        "Part of a drink bottle, with a cylindrical body and cap."
+      ]
+    },
+    {
+      "ID": "O002",
+      "Concept": "Cup",
+      "Definition": "A cylindrical vessel with a lid or open top, often metallic or transparent, and typically taller than wide, differing from a bottle by its open or sealed top and lack of neck.",
+      "detector_labels": [
+        "cup"
+      ],
+      "enabled_for_tracking": true
+    },
+    {
+      "ID": "O003",
+      "Concept": "Smartphone",
+      "Definition": "A small dark rectangular device with rounded corners, featuring a smooth surface and a visible screen edge, differing from a laptop by its compact size and single display.",
+      "detector_labels": [
+        "cell phone"
+      ],
+      "enabled_for_tracking": true
+    },
+    {
+      "ID": "O004",
+      "Concept": "Laptop",
+      "Definition": "An open, rectangular device with a flat screen and keyboard, often showing a visible hinge and varying in color and material, distinguishing it from a computer mouse by its display and input surface.",
+      "detector_labels": [
+        "laptop"
+      ],
+      "enabled_for_tracking": true,
+      "matching_prompts": [
+        "A cropped photo of a laptop computer.",
+        "A laptop computer seen from behind, showing its outer lid.",
+        "A laptop computer with a screen and keyboard."
+      ]
+    },
+    {
+      "ID": "O005",
+      "Concept": "Desk",
+      "Definition": "A flat, rectangular surface with a solid, light-colored top and defined edges, often supporting writing tools, contrasting with a laptop by its lack of screen and keyboard.",
+      "detector_labels": [
+        "dining table"
+      ],
+      "mapping_note": "Approximate proposal mapping: COCO dining table to classroom Desk. Inspect false positives.",
+      "enabled_for_tracking": false
+    },
+    {
+      "ID": "O006",
+      "Concept": "Chair",
+      "Definition": "A seat with a curved back and white plastic frame, partially visible and often paired with a desk, contrasting with a stool by its structural support and backrest.",
+      "detector_labels": [
+        "chair"
+      ],
+      "enabled_for_tracking": false
+    },
+    {
+      "ID": "O007",
+      "Concept": "Computer mouse",
+      "Definition": "A small, ergonomic device with a curved shape and visible wire or wireless indicator, often paired with a laptop, distinguishing it from a pen by its control surface and shape.",
+      "detector_labels": [
+        "mouse"
+      ],
+      "enabled_for_tracking": true
+    },
+    {
+      "ID": "O008",
+      "Concept": "Pen",
+      "Definition": "A slender, pointed object with a narrow body and sharp tip, often elongated and cylindrical in form, distinguishing it from a pencil by its pointed tip and narrow profile.",
+      "detector_labels": [
+        "pen"
+      ],
+      "mapping_note": "Text-conditioned proposal class in Grounding DINO. Legacy COCO detectors have no direct proposal class.",
+      "enabled_for_tracking": true
+    },
+    {
+      "ID": "O009",
+      "Concept": "Book",
+      "Definition": "A closed or open volume with a hardcover and visible pages, typically rectangular and upright, distinguishing it from a notebook by its cover thickness and page arrangement.",
+      "detector_labels": [
+        "book"
+      ],
+      "enabled_for_tracking": true
+    },
+    {
+      "ID": "O010",
+      "Concept": "Notebook",
+      "Definition": "An open notebook with flat, light-colored cover and visible pages, arranged in a rectangular, stable, two-dimensional layout, differing from a book by its thinner cover and page structure.",
+      "detector_labels": [
+        "notebook"
+      ],
+      "mapping_note": "Text-conditioned proposal class in Grounding DINO. Legacy COCO detectors have no direct proposal class.",
+      "enabled_for_tracking": true
+    }
+  ]
+}
