@@ -1,0 +1,4 @@
+# Only for MP4 input. The demo and tests use the Python standard library.
+mediapipe==0.10.32
+numpy
+opencv-contrib-python
