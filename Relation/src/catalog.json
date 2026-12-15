@@ -1,0 +1,84 @@
+{
+  "version": "1.0-pilot",
+  "language": "en",
+  "states": ["True", "False", "Unknown"],
+  "predicates": [
+    {
+      "id": "near", "phrase_en": "near", "scope": "image_plane",
+      "template_en": "The {a} is near the {b} in the image.",
+      "arguments": ["body_part / object", "object / body_part / region"],
+      "evidence": ["distance_to_region", "reference_scale", "validity"],
+      "implementation": "replayed", "example": ["student's left hand", "bottle"]
+    },
+    {
+      "id": "inside_region", "phrase_en": "inside the region", "scope": "image_plane",
+      "template_en": "The {a} is inside the {b} in the image.",
+      "arguments": ["tracked_point", "registered_region"],
+      "evidence": ["point_xy", "region_boundary"],
+      "implementation": "assisted", "example": ["tracked pen tip", "page region"]
+    },
+    {
+      "id": "facing", "phrase_en": "facing", "scope": "direction_candidate",
+      "template_en": "The orientation of the {a} is consistent with facing the {b}.",
+      "arguments": ["head", "device / person / registered_zone"],
+      "evidence": ["head_direction", "target_direction", "visible_landmarks"],
+      "implementation": "replayed", "example": ["student's head", "teaching area"]
+    },
+    {
+      "id": "approaching", "phrase_en": "getting closer to", "scope": "net_change_2d",
+      "template_en": "The distance between the {a} and the {b} decreases in the image.",
+      "arguments": ["tracked_point", "tracked_point"],
+      "evidence": ["initial_distance", "final_distance", "reference_scale", "valid_window"],
+      "implementation": "replayed", "example": ["bottle center", "student's mouth"]
+    },
+    {
+      "id": "moving_away_from", "phrase_en": "moving away from", "scope": "net_change_2d",
+      "template_en": "The distance between the {a} and the {b} increases in the image.",
+      "arguments": ["tracked_point", "tracked_point"],
+      "evidence": ["initial_distance", "final_distance", "reference_scale", "valid_window"],
+      "implementation": "replayed", "example": ["bottle center", "student's mouth"]
+    },
+    {
+      "id": "stays_near", "phrase_en": "stays near", "scope": "image_plane",
+      "template_en": "The {a} stays near the {b} in the image.",
+      "arguments": ["body_part / object", "object / body_part / region"],
+      "evidence": ["near", "valid_window"],
+      "implementation": "replayed", "example": ["student's head", "student's forearm"]
+    },
+    {
+      "id": "co_moving_with", "phrase_en": "moving together with", "scope": "image_plane",
+      "template_en": "The {a} and the {b} move together in the image.",
+      "arguments": ["tracked_point", "tracked_point"],
+      "evidence": ["travel", "angle", "length_ratio", "spread", "valid_window"],
+      "implementation": "replayed", "example": ["student's left wrist", "bottle center"]
+    },
+    {
+      "id": "holding", "phrase_en": "appears to be holding", "scope": "candidate",
+      "template_en": "The {a} appears to be holding the {b}.",
+      "arguments": ["hand", "movable_object"],
+      "evidence": ["near", "stays_near", "co_moving_with", "consistent_assignment"],
+      "implementation": "replayed", "example": ["student's left hand", "bottle"]
+    },
+    {
+      "id": "moving_over", "phrase_en": "moving over", "scope": "image_plane",
+      "template_en": "The {a} moves within the {b} in the image.",
+      "arguments": ["tracked_point", "registered_region"],
+      "evidence": ["inside_region", "path_length", "reference_scale", "valid_window"],
+      "implementation": "assisted", "example": ["tracked pen tip", "page region"]
+    },
+    {
+      "id": "tapping", "phrase_en": "appears to tap", "scope": "candidate",
+      "template_en": "The {a} appears to tap the {b}.",
+      "arguments": ["fingertip", "touch_surface"],
+      "evidence": ["approach", "brief_contact_evidence", "withdrawal", "no_drag"],
+      "implementation": "proposed", "example": ["student's fingertip", "phone screen"]
+    },
+    {
+      "id": "swiping", "phrase_en": "appears to swipe across", "scope": "candidate",
+      "template_en": "The {a} appears to swipe across the {b}.",
+      "arguments": ["fingertip", "touch_surface"],
+      "evidence": ["contact_evidence", "relative_slide", "release"],
+      "implementation": "proposed", "example": ["student's fingertip", "phone screen"]
+    }
+  ]
+}

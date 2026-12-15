@@ -1,0 +1,14 @@
+﻿predicate,mode,True,False,Unknown,pair_frame_count
+near,automatic,2860,17128,25586,45574
+near,C12_head,105,0,0,105
+inside_region,C15_tip,122,0,0,122
+facing,automatic,133,445,3153,3731
+approaching,automatic,1928,4046,37988,43962
+moving_away_from,automatic,1870,4104,37988,43962
+stays_near,automatic,538,5017,38407,43962
+stays_near,C12_head,97,0,8,105
+co_moving_with,automatic,46,2546,26716,29308
+holding,automatic,14,8719,20575,29308
+moving_over,C15_tip,8,76,38,122
+tapping,proposed,,,,
+swiping,proposed,,,,

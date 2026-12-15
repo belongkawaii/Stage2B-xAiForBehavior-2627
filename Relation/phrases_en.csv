@@ -1,0 +1,27 @@
+﻿usage,situation,predicate,subject_example,object_example,phrase_en,sentence_en,pair_mode,scope
+illustration_only,writing,near,student's right hand,pen,near,The student's right hand is near the pen in the image.,proposed,image_plane
+illustration_only,writing,stays_near,student's right hand,pen,stays near,The student's right hand stays near the pen in the image.,proposed,image_plane
+illustration_only,writing,co_moving_with,student's right wrist,pen center,moving together with,The student's right wrist and the pen center move together in the image.,proposed,image_plane
+illustration_only,writing,holding,student's right hand,pen,appears to be holding,The student's right hand appears to be holding the pen.,proposed,candidate
+illustration_only,drinking,near,student's left hand,bottle,near,The student's left hand is near the bottle in the image.,automatic,image_plane
+illustration_only,drinking,stays_near,student's left hand,bottle,stays near,The student's left hand stays near the bottle in the image.,automatic,image_plane
+illustration_only,drinking,co_moving_with,student's left wrist,bottle center,moving together with,The student's left wrist and the bottle center move together in the image.,automatic,image_plane
+illustration_only,drinking,holding,student's left hand,bottle,appears to be holding,The student's left hand appears to be holding the bottle.,automatic,candidate
+illustration_only,play_phone,near,student's right hand,phone,near,The student's right hand is near the phone in the image.,automatic,image_plane
+illustration_only,play_phone,stays_near,student's right hand,phone,stays near,The student's right hand stays near the phone in the image.,proposed,image_plane
+illustration_only,play_phone,co_moving_with,student's right wrist,phone center,moving together with,The student's right wrist and the phone center move together in the image.,proposed,image_plane
+illustration_only,play_phone,holding,student's right hand,phone,appears to be holding,The student's right hand appears to be holding the phone.,proposed,candidate
+illustration_only,writing,inside_region,tracked pen tip,page region,inside the region,The tracked pen tip is inside the page region in the image.,assisted,image_plane
+illustration_only,writing,moving_over,tracked pen tip,page region,moving over,The tracked pen tip moves within the page region in the image.,assisted,image_plane
+illustration_only,drinking,approaching,bottle center,student's mouth,getting closer to,The distance between the bottle center and the student's mouth decreases in the image.,automatic,net_change_2d
+illustration_only,drinking,moving_away_from,bottle center,student's mouth,moving away from,The distance between the bottle center and the student's mouth increases in the image.,automatic,net_change_2d
+illustration_only,drinking,near,bottle,student's mouth,near,The bottle is near the student's mouth in the image.,automatic,image_plane
+illustration_only,sleeping,near,student's head,marked region,near,The student's head is near the marked region in the image.,assisted,image_plane
+illustration_only,drinking,stays_near,bottle,student's mouth,stays near,The bottle stays near the student's mouth in the image.,automatic,image_plane
+illustration_only,sleeping,stays_near,student's head,marked region,stays near,The student's head stays near the marked region in the image.,assisted,image_plane
+illustration_only,play_phone,tapping,student's fingertip,phone screen,appears to tap,The student's fingertip appears to tap the phone screen.,proposed,candidate
+illustration_only,play_phone,swiping,student's fingertip,phone screen,appears to swipe across,The student's fingertip appears to swipe across the phone screen.,proposed,candidate
+illustration_only,play_phone,facing,student's head,phone,facing,The orientation of the student's head is consistent with facing the phone.,automatic,direction_candidate
+illustration_only,lecture,facing,student's head,teaching area,facing,The orientation of the student's head is consistent with facing the teaching area.,needs_context,direction_candidate
+illustration_only,talking,facing,student's head,other person,facing,The orientation of the student's head is consistent with facing the other person.,automatic,direction_candidate
+illustration_only,watch_computer,facing,student's head,laptop,facing,The orientation of the student's head is consistent with facing the laptop.,automatic,direction_candidate
